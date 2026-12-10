@@ -67,6 +67,16 @@ highlights:
     label: Faster business flows (24s to 8s)
 
 experience:
+  - company: EPAM Systems
+    location: Canada
+    role: Solution Architect II
+    type: Full-time
+    start: 10/2026
+    end:
+    tech: [Revenue Cloud, CPQ Migration, Document Generation, Apex, LWC]
+    highlights:
+      - Leading Salesforce CPQ to ARM Migration
+
   - company: LTM Ltd.
     location: Canada
     role: Salesforce Technical Architect
